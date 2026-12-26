@@ -43,8 +43,8 @@ src/
 ## Getting Started
 
 ```bash
-git clone <repository-url>
-cd <project-folder>
+git clone https://github.com/hk12214/nodejs-backend-learning.git
+cd nodejs-backend-learning
 npm install
 npm run dev
 ```
