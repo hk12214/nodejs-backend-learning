@@ -22,7 +22,24 @@ const getPosts = async (req ,res)=>{
          res.status(500).json({message:"internal server error",error});
     }
 }
+//update post
+const updatePost = async (req,res)=>{
+    try {
+        // empty check
+        if(Object.keys(req.body).length === 0){
+            return res.status(400).json({message:"No data provided for update"});
+        }
+        const post = await Post.findByIdAndUpdate(req.params.id,req.body,{new:true});
+
+        if(!post) return res.status(404).josn({message:"post not found"});
+        res.status(200).json({message:"post updated sucssefully",post});
+
+    } catch (error) {
+         res.status(500).json({message:"internal server error",error});
+    }
+}
 export {
     createPost,
-    getPosts
+    getPosts,
+    updatePost
 };
