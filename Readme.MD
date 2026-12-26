@@ -3,6 +3,7 @@
 A beginner backend development project built while learning **Node.js, Express.js, and MongoDB**. This project focuses on understanding backend concepts and building REST APIs.
 
 ## Technologies
+
 - Node.js
 - Express.js
 - MongoDB
@@ -10,6 +11,7 @@ A beginner backend development project built while learning **Node.js, Express.j
 - JavaScript
 
 ## Features
+
 - MongoDB database connection
 - Express server setup
 - User registration API
@@ -34,7 +36,8 @@ src/
 │   ├── user.route.js
 │   └── post.route.js
 ├── app.js
-└── index.js
+├── index.js
+└── Readme.MD
 ```
 
 ## Getting Started
@@ -54,9 +57,9 @@ Create a `.env` file for your environment variables.
 - [x] MongoDB connection
 - [x] User registration
 - [x] Create post API
-- [ ] Read post API
-- [ ] Update post API
-- [ ] Delete post API
+- [x] Read post API
+- [x] Update post API
+- [x] Delete post API
 
 ## Purpose
 
