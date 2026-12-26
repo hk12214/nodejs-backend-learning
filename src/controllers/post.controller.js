@@ -12,6 +12,17 @@ const createPost = async (req,res)=>{
         res.status(500).json({message:"internal server error",error});
     }
 }
+// read all posts
+const getPosts = async (req ,res)=>{
+    try {
+        const post= await Post.find();
+        res.status(200).json(post)
+        
+    } catch (error) {
+         res.status(500).json({message:"internal server error",error});
+    }
+}
 export {
-    createPost
+    createPost,
+    getPosts
 };

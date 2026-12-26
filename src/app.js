@@ -8,7 +8,7 @@ app.use(express.json());
 
 //routes declaration
 app.use("/api/v1/users",userRouter)
-app.use("/api/v1/users",postRouter)
+app.use("/api/v1/posts",postRouter)
 
 //example rout: http://localhost:4000/api/v1/users/register
 
